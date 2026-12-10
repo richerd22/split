@@ -1,0 +1,111 @@
+[
+ {
+  "name": "ASCAP",
+  "country": "US",
+  "founded": "1914",
+  "collects": "Performance",
+  "reported": "Revenue $1.945bn; distributed $1.759bn (2025)",
+  "source_url": "https://www.musicbusinessworldwide.com/ascap-paid-out-a-record-1-76bn-to-songwriters-and-publishers-in-2025"
+ },
+ {
+  "name": "BMI",
+  "country": "US",
+  "founded": "1939",
+  "collects": "Performance",
+  "reported": "Distributions up 10% to an all-time high (fiscal year to June 30, 2025)",
+  "source_url": "https://cdn.bmi.com/pdfs/publications/2025/bmi-year-in-review-2025.pdf"
+ },
+ {
+  "name": "SESAC",
+  "country": "US",
+  "founded": "1930",
+  "collects": "Performance",
+  "reported": "",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html"
+ },
+ {
+  "name": "Global Music Rights",
+  "country": "US",
+  "founded": "2013",
+  "collects": "Performance",
+  "reported": "",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html"
+ },
+ {
+  "name": "The MLC",
+  "country": "US",
+  "founded": "2019 (designated by the US Copyright Office)",
+  "collects": "Mechanical (digital, US blanket licence since 2021)",
+  "reported": "€835m ($942m) counted in CISAC's 2025 global total",
+  "source_url": "https://musicbusinessworldwide.com/5-things-to-know-about-cisacs-global-report-as-songwriter-royalty-collections-hit-record-15-9b-in-2025-with-900m-from-the-mlc-and-ai-in-focus",
+  "founded_source_url": "https://www.themlc.com/news/copyright-office-issues-final-rule-designating-mlc-and-digital-licensee-coordinator-under-the-mma-mechanical-licensing-collective"
+ },
+ {
+  "name": "SoundExchange",
+  "country": "US",
+  "founded": "2003",
+  "collects": "Neighboring (US digital performance of sound recordings)",
+  "reported": "Collected $1,052m; distributed $992m gross (2025, unaudited)",
+  "source_url": "https://www.soundexchange.com/wp-content/uploads/2026/03/2025-SoundExchange-Fiscal-Report-Unaudited-Final.pdf"
+ },
+ {
+  "name": "SOCAN",
+  "country": "Canada",
+  "founded": "1990 (merger of PROCAN and CAPAC)",
+  "collects": "Performance",
+  "reported": "Revenue CAD 587.1m; distributed CAD 511.9m (2025)",
+  "source_url": "https://www.socan.com/socan-2025-revenue-hits-record-587m/",
+  "founded_source_url": "https://www.socanmagazine.ca/about/"
+ },
+ {
+  "name": "PRS for Music",
+  "country": "UK",
+  "founded": "",
+  "collects": "Performance (mechanical through MCPS)",
+  "reported": "Collections £1.24bn; distributed £1.07bn (2025)",
+  "source_url": "https://www.musicbusinessworldwide.com/the-uks-prs-for-music-paid-out-1-41b-to-songwriters-composers-and-publishers-in-2025/"
+ },
+ {
+  "name": "PPL",
+  "country": "UK",
+  "founded": "",
+  "collects": "Neighboring (recorded music)",
+  "reported": "Revenue £315.3m (2025)",
+  "source_url": "https://www.ppluk.com/about-us/news/ppl-delivers-4-75-year-on-year-growth-with-annual-revenue-of-315-3-million-driven-by-a-strong-international-performance/"
+ },
+ {
+  "name": "GEMA",
+  "country": "Germany",
+  "founded": "1903 (predecessor AFMA)",
+  "collects": "Performance and mechanical",
+  "reported": "Income €1.34bn; distributable €1.15bn (2025)",
+  "source_url": "https://www.gema.de/en/w/annual-report-2025-press-release",
+  "founded_source_url": "https://www.gema.de/en/help/gema/organisation/questions-and-answers/what-is-gema"
+ },
+ {
+  "name": "Sacem",
+  "country": "France",
+  "founded": "1851",
+  "collects": "Performance and mechanical",
+  "reported": "Revenue €1.804bn; distributed €1.502bn (2025)",
+  "source_url": "https://www.musicbusinessworldwide.com/sacem-paid-out-1-7bn-to-composers-and-publishers-in-2025-on-21-yoy-revenue-jump-to-2bn/",
+  "founded_source_url": "https://sacem.lu/en/sacem-luxembourg/our-mission/historical-background"
+ },
+ {
+  "name": "JASRAC",
+  "country": "Japan",
+  "founded": "",
+  "collects": "Performance and mechanical",
+  "reported": "Over 150bn yen, about $940m (fiscal 2025)",
+  "source_url": "https://www.mlex.com/mlex/amp/articles/2480352"
+ },
+ {
+  "name": "APRA AMCOS",
+  "country": "Australia and New Zealand",
+  "founded": "1926 (APRA)",
+  "collects": "Performance (APRA) and mechanical (AMCOS)",
+  "reported": "Group revenue $787.9m; net distributable $683.4m (FY25)",
+  "source_url": "https://www.apraamcos.com.au/about-us/news-and-events/year-in-review-25",
+  "founded_source_url": "https://www.apraamcos.com.au/about/about-apra"
+ }
+]

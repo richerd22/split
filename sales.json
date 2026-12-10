@@ -1,0 +1,106 @@
+[
+ {
+  "name": "Bob Dylan",
+  "buyer": "Universal Music Publishing Group",
+  "year": "2020",
+  "price": "More than $300M (New York Times, via NPR); not officially announced",
+  "what": "Songwriting catalog, 600+ songs",
+  "source_url": "https://www.npr.org/2020/12/07/943818966/bob-dylan-sells-songwriting-catalog-in-nine-figure-deal"
+ },
+ {
+  "name": "Bruce Springsteen",
+  "buyer": "Sony Music",
+  "year": "2021",
+  "price": "About $500M (Billboard, New York Times; estimated)",
+  "what": "Recorded music and songwriting catalogs",
+  "source_url": "https://www.cbsnews.com/amp/news/bruce-springsteen-sony-music-sells-catalog-500-million-reports"
+ },
+ {
+  "name": "Bob Dylan",
+  "buyer": "Sony Music Entertainment",
+  "year": "2021",
+  "price": "Undisclosed; $150M to $200M (Variety, citing sources)",
+  "what": "Entire recorded catalog from 1962 to 2020, plus rights to future releases; closed July 2021, announced January 2022",
+  "source_url": "https://www.nbcnews.com/pop-culture/pop-culture-news/bob-dylan-sells-entire-catalog-recorded-music-sony-music-rcna13434"
+ },
+ {
+  "name": "Michael Jackson estate",
+  "buyer": "Sony Music",
+  "year": "2024",
+  "price": "At least $600M for half (Billboard, citing sources); Billboard valued the music assets at more than $1.2B; not confirmed",
+  "what": "Half of the estate's interest in his publishing and recorded masters; MJ the Musical royalties reportedly excluded",
+  "source_url": "https://www.bloomberg.com/news/articles/2024-02-09/sony-to-acquire-michael-jackson-music-catalog-billboard-reports"
+ },
+ {
+  "name": "Pink Floyd",
+  "buyer": "Sony Music",
+  "year": "2024",
+  "price": "About $400M (sources cited by MBW)",
+  "what": "Recorded catalog, neighboring rights, name and likeness; not publishing",
+  "source_url": "https://www.musicbusinessworldwide.com/sony-strikes-deal-to-acquire-pink-floyd-catalog-in-400-million-deal-say-sources"
+ },
+ {
+  "name": "Queen",
+  "buyer": "Sony Music",
+  "year": "2024",
+  "price": "£1B, around $1.27B (Variety, June 2024, citing two sources); $1.2B (MBW, October 2024); price not confirmed by Sony",
+  "what": "Catalog and other rights: global publishing plus recorded rights outside North America (North American recordings stay with Disney; live income stays with the band)",
+  "source_url": "https://variety.com/2024/music/news/queen-catalog-acquired-by-sony-music-1-billion-1236042619"
+ },
+ {
+  "name": "Hipgnosis Songs Fund",
+  "buyer": "Blackstone",
+  "year": "2024",
+  "price": "$1.58B (MBW), $1.6B (New York Times, via Pitchfork); enterprise value about $2.2B (MBW)",
+  "what": "The whole listed song fund",
+  "source_url": "https://ca.finance.yahoo.com/news/hipgnosis-sells-blackstone-1-6-194915736.html"
+ },
+ {
+  "name": "Hipgnosis Songs Group (formerly Big Deal Music)",
+  "buyer": "Sony Music Publishing",
+  "year": "2025",
+  "price": "",
+  "what": "Publishing company",
+  "source_url": "https://www.musicbusinessworldwide.com/done-deal-sony-music-publishing-completes-acquisition-of-recognition-music-groups-catalog/"
+ },
+ {
+  "name": "Recognition Music Group (part)",
+  "buyer": "Sony Music Group",
+  "year": "2026",
+  "price": "More than $200M (Billboard)",
+  "what": "A tranche, mostly publishing plus some master royalty streams; reportedly includes works by Jeff Bhasker and Jack Antonoff",
+  "source_url": "https://musicbusinessworldwide.com/blackstone-sells-part-of-recognition-music-catalog-to-sony-music-for-over-200m-report"
+ },
+ {
+  "name": "Recognition Music Group (whole)",
+  "buyer": "Sony Music Publishing with a Sony-GIC venture",
+  "year": "2026",
+  "price": "Undisclosed; Bloomberg reported a $3.5-4B value before the deal",
+  "what": "Portfolio of 45,000+ songs",
+  "source_url": "https://www.musicbusinessworldwide.com/done-deal-sony-music-publishing-completes-acquisition-of-recognition-music-groups-catalog/"
+ },
+ {
+  "name": "Big Machine Label Group",
+  "buyer": "Ithaca Holdings (Scooter Braun)",
+  "year": "2019",
+  "price": "\"Just over $300 million\"",
+  "what": "Whole label, including Taylor Swift's first six masters",
+  "source_url": "https://www.axios.com/2020/11/16/scooter-braun-sells-taylor-swift-masters-to-shamrock-capital"
+ },
+ {
+  "name": "Taylor Swift masters (first six albums)",
+  "buyer": "Shamrock Capital",
+  "year": "2020",
+  "price": "\"North of $300 million\" (Variety, via Axios); a speculated $450M (Variety, via KOMO)",
+  "what": "Masters of her first six albums",
+  "source_url": "https://www.axios.com/2020/11/16/scooter-braun-sells-taylor-swift-masters-to-shamrock-capital"
+ },
+ {
+  "name": "Taylor Swift masters (first six albums)",
+  "buyer": "Taylor Swift",
+  "year": "2025",
+  "price": "Undisclosed (AP); Variety reported closer to $300M (via KOMO)",
+  "what": "Masters of her first six albums",
+  "source_url": "https://fortune.com/2025/05/30/taylor-swift-masters-shamrock-capital-music-scooter-braun/"
+ }
+]

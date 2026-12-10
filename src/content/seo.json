@@ -1,0 +1,72 @@
+{
+ "title": "The Split: how a song gets paid - royalties, PROs, mechanicals, streaming payouts, sync, catalog sales and the famous cases",
+ "description": "An independent, cited field guide to how a song gets paid: the two copyrights, performance and mechanical royalties, streaming payouts, record and publishing deals, sync, catalog sales and the court cases.",
+ "paths": [
+  {
+   "who": "Wrote a song",
+   "title": "The song",
+   "blurb": "The two copyrights, the societies and the mechanicals.",
+   "slugs": [
+    "basics",
+    "performance",
+    "mechanical"
+   ]
+  },
+  {
+   "who": "Putting music out",
+   "title": "The release",
+   "blurb": "Streaming money, neighbouring rights and the deals.",
+   "slugs": [
+    "streaming",
+    "neighboring",
+    "deals"
+   ]
+  },
+  {
+   "who": "Following the big money",
+   "title": "The checks",
+   "blurb": "Sync fees, catalog sales and what AI is changing.",
+   "slugs": [
+    "sync",
+    "catalogs",
+    "ai"
+   ]
+  },
+  {
+   "who": "Here for the drama",
+   "title": "The court file",
+   "blurb": "Happy Birthday, Blurred Lines, Stairway and more.",
+   "slugs": [
+    "cases",
+    "basics",
+    "sync"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between the master and the publishing?",
+   "a": "The publishing is the musical work: the composition and lyrics, usually created by songwriters. The master is the sound recording, made by performers, producers and others. The US Copyright Office calls them separate works that are commonly owned and licensed separately."
+  },
+  {
+   "q": "Why don't radio stations pay artists in the US?",
+   "a": "In the US, the public performance right for sound recordings covers only digital audio transmissions. AM/FM stations pay songwriters and publishers through the PROs but pay performers and labels nothing for the recording."
+  },
+  {
+   "q": "How much does Spotify pay per stream?",
+   "a": "There is no fixed per-stream rate. Spotify pays rights holders a share of its revenue - about two-thirds of music revenue by its own account, more than $11bn for 2025 - and what one play is worth varies with country, subscription type and total plays."
+  },
+  {
+   "q": "What is the mechanical royalty rate for 2026?",
+   "a": "The US statutory rate for physical copies and downloads is 13.1 cents per song, or 2.52 cents per minute for longer songs, as reported for 2026. It has risen each year with inflation since Phonorecords IV set 12 cents for 2023."
+  },
+  {
+   "q": "What percentage royalty does an artist get on a record deal?",
+   "a": "Music lawyer Donald Passman told NPR's Planet Money in 2022 that the artist typically gets 20% and the label 80%. Evidence to the UK Parliament's 2021 streaming inquiry cited 20-25% on new artist deals, and a 2024 op-ed put royalty-base deals at about 15-20%."
+  },
+  {
+   "q": "Is \"Happy Birthday\" still copyrighted?",
+   "a": "In 2015 a US federal judge ruled Warner/Chappell's copyright claim invalid, because the 1935 registration covered only a piano arrangement. Warner/Chappell settled the class action for a reported $14 million in 2016, and the song was expected to enter the public domain once the ruling became final."
+  }
+ ]
+}

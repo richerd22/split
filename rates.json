@@ -1,0 +1,184 @@
+[
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "2 cents per copy",
+  "year": "1909-1977",
+  "who": "US Congress (Copyright Act of 1909); listed by the US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "2.75 cents or 0.5 cent per minute",
+  "year": "1978",
+  "who": "US Congress (Copyright Act of 1976); listed by the US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "4 cents or 0.75 cent per minute",
+  "year": "1981",
+  "who": "1980 rate adjustment proceeding; listed by the US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "4.25 cents or 0.8 cent per minute",
+  "year": "1983",
+  "who": "1980 rate adjustment proceeding; listed by the US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "4.5 cents or 0.85 cent per minute",
+  "year": "1984 (from July 1)",
+  "who": "1980 rate adjustment proceeding; listed by the US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "5 cents or 0.95 cent per minute",
+  "year": "1986",
+  "who": "1980 rate adjustment proceeding; listed by the US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "5.25 cents rising to 6.95 cents in CPI-linked steps",
+  "year": "1988-1997",
+  "who": "US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "7.1 cents rising to 8.5 cents",
+  "year": "1998-2005",
+  "who": "1997 proceeding; listed by the US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "9.1 cents or 1.75 cents per minute",
+  "year": "2006-2022",
+  "who": "Listed by the US Copyright Office from January 1, 2006; still the rate in force in the Phonorecords IV record (Federal Register, December 16, 2022). The Copyright Office circular (rev. 03/2024) prints its 12.4-cent row from March 1, 2009, which conflicts with that record.",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "12 cents or 2.31 cents per minute",
+  "year": "2023",
+  "who": "Copyright Royalty Board (Phonorecords IV)",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "12.4 cents or 2.38 cents per minute",
+  "year": "2024 (effective December 12, 2023)",
+  "who": "Copyright Royalty Board (Phonorecords IV inflation adjustment); listed by the US Copyright Office",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "US statutory mechanical rate, physical and downloads",
+  "rate": "13.1 cents or 2.52 cents per minute",
+  "year": "2026",
+  "who": "Reported by Music Business Worldwide",
+  "source_url": "https://www.musicbusinessworldwide.com/phono-v-streaming-rate-proposals-filed-with-us-copyright-royalty-board-as-dima-points-to-30-growth-in-publishing-revenues-since-2022/"
+ },
+ {
+  "item": "US ringtone mechanical rate",
+  "rate": "24 cents",
+  "year": "2026",
+  "who": "Listed by the US Copyright Office; frozen under the proposed Phono V settlement, reported by Music Business Worldwide",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "item": "Projected US physical and download mechanical rate under the proposed Phono V settlement",
+  "rate": "about 13.7 cents",
+  "year": "2028",
+  "who": "Estimate by the record companies and A2IM, parties to the proposed settlement, reported by Music Business Worldwide",
+  "source_url": "https://www.musicbusinessworldwide.com/phono-v-streaming-rate-proposals-filed-with-us-copyright-royalty-board-as-dima-points-to-30-growth-in-publishing-revenues-since-2022/"
+ },
+ {
+  "item": "US streaming mechanical headline rate (Phonorecords III)",
+  "rate": "raised from 10.5% to 15.1% of service revenue, phased in from 11.4% in 2018",
+  "year": "2018-2022",
+  "who": "Copyright Royalty Board, reported by Music Business Worldwide",
+  "source_url": "https://www.musicbusinessworldwide.com/phono-v-streaming-rate-proposals-filed-with-us-copyright-royalty-board-as-dima-points-to-30-growth-in-publishing-revenues-since-2022/"
+ },
+ {
+  "item": "US streaming mechanical headline rate (Phonorecords IV)",
+  "rate": "15.1% (2023), 15.2% (2024), 15.25% (2025), 15.3% (2026), 15.35% (2027) of service revenue, or a total content cost test if greater",
+  "year": "2023-2027",
+  "who": "Copyright Royalty Board final rule (settlement), Federal Register, December 30, 2022",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2022-12-30/pdf/2022-28316.pdf"
+ },
+ {
+  "item": "Proposed US streaming mechanical rate (Phonorecords V)",
+  "rate": "$0.0030 per interactive stream, inflation-adjusted",
+  "year": "2028",
+  "who": "Proposal by SGA, Word Collections, Eight Mile, George Johnson, SCL and MCNA, reported by Music Business Worldwide",
+  "source_url": "https://www.musicbusinessworldwide.com/phono-v-streaming-rate-proposals-filed-with-us-copyright-royalty-board-as-dima-points-to-30-growth-in-publishing-revenues-since-2022/"
+ },
+ {
+  "item": "Share of music revenue Spotify pays to rights holders",
+  "rate": "about two-thirds (almost 70%)",
+  "year": "2025",
+  "who": "Spotify (company figure)",
+  "source_url": "https://newsroom.spotify.com/2026-01-28/2025-music-industry-payouts-whats-next-for-artists/"
+ },
+ {
+  "item": "Spotify recorded-music royalty threshold",
+  "rate": "1,000 streams in the previous 12 months",
+  "year": "2024",
+  "who": "Spotify (from April 1, 2024)",
+  "source_url": "https://artists.spotify.com/en/blog/modernizing-our-royalty-system"
+ },
+ {
+  "item": "Deezer artist-centric 'professional artist' threshold",
+  "rate": "1,000 monthly streams from 500 unique listeners",
+  "year": "2023",
+  "who": "Deezer and Universal Music Group, reported by Variety",
+  "source_url": "https://variety.com/2023/music/news/universal-music-deezer-launch-artist-centric-streaming-payment-model-1235714873"
+ },
+ {
+  "item": "Publishing share of UK streaming revenue",
+  "rate": "15%",
+  "year": "2021",
+  "who": "Competition and Markets Authority",
+  "source_url": "https://www.gov.uk/government/publications/music-and-streaming-market-study-final-report/executive-summary"
+ },
+ {
+  "item": "Recordings share of UK streaming revenue",
+  "rate": "53%",
+  "year": "2021",
+  "who": "Competition and Markets Authority",
+  "source_url": "https://www.gov.uk/government/publications/music-and-streaming-market-study-final-report/executive-summary"
+ },
+ {
+  "item": "Average gross royalty rate, major-label new-artist multi-track deals (UK)",
+  "rate": "23.3% (19.7% in 2012)",
+  "year": "2021",
+  "who": "Competition and Markets Authority",
+  "source_url": "https://www.gov.uk/government/publications/music-and-streaming-market-study-final-report/executive-summary"
+ },
+ {
+  "item": "SoundExchange statutory split (copyright owner / featured artist / non-featured)",
+  "rate": "50% / 45% / 5%",
+  "year": "statute",
+  "who": "US statute 17 U.S.C. 114(g)(2), as stated by SoundExchange",
+  "source_url": "https://www.soundexchange.com/wp-content/uploads/2026/03/2025-SoundExchange-Fiscal-Report-Unaudited-Final.pdf"
+ },
+ {
+  "item": "SoundExchange administration rate",
+  "rate": "6.3% (5.2% in 2024)",
+  "year": "2025",
+  "who": "SoundExchange",
+  "source_url": "https://www.soundexchange.com/wp-content/uploads/2026/03/2025-SoundExchange-Fiscal-Report-Unaudited-Final.pdf"
+ },
+ {
+  "item": "MLC pass-through of songwriter share in market share distributions",
+  "rate": "at least 50%",
+  "year": "2027",
+  "who": "The MLC rules, reported by Music Business Worldwide",
+  "source_url": "https://www.musicbusinessworldwide.com/the-mlc-has-paid-out-more-than-4-2bn-to-songwriters-and-publishers-to-date-and-will-begin-market-share-distributions-of-unmatched-and-unclaimed-royalties-in-april-2027/"
+ }
+]

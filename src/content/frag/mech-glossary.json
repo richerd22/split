@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Mechanical royalty",
+  "definition": "Money owed to songwriters and publishers when a song is reproduced - pressed, downloaded or streamed on demand. The name dates from piano rolls and the 1909 US mechanical reproduction right.",
+  "section": "mechanical",
+  "source_url": "https://copyright.gov/timeline/timeline_1900-1950.html"
+ },
+ {
+  "term": "Compulsory license",
+  "definition": "In the US, the rule that lets anyone record a released song without the owner's consent if they follow the license terms and pay the set rate. First created by the Copyright Act of 1909.",
+  "section": "mechanical",
+  "source_url": "https://copyright.gov/timeline/timeline_1900-1950.html"
+ },
+ {
+  "term": "Statutory rate",
+  "definition": "The US mechanical rate fixed by law or the Copyright Royalty Board: 2 cents a copy from 1909 to 1977, 13.1 cents in 2026 as reported.",
+  "section": "mechanical",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "term": "Per-minute rate",
+  "definition": "A US mechanical rate charged per minute of playing time, which applies to long songs when it is larger than the flat rate (2.52 cents per minute in 2026 as reported).",
+  "section": "mechanical",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf"
+ },
+ {
+  "term": "Copyright Royalty Board (CRB)",
+  "definition": "Three US judges who set statutory royalty rates in proceedings covering five years each.",
+  "section": "mechanical",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm"
+ },
+ {
+  "term": "Phonorecords (Phono) proceedings",
+  "definition": "The CRB's mechanical rate cases, numbered I to V. Phono IV covers 2023 to 2027; Phono V will cover 2028 to 2032.",
+  "section": "mechanical",
+  "source_url": "https://www.musicbusinessworldwide.com/phono-v-streaming-rate-proposals-filed-with-us-copyright-royalty-board-as-dima-points-to-30-growth-in-publishing-revenues-since-2022/"
+ },
+ {
+  "term": "Headline rate",
+  "definition": "In US streaming mechanicals, the percentage of a service's revenue owed to the song side: 15.1% under Phono III, and 15.1% in 2023 rising to 15.35% in 2027 under Phono IV.",
+  "section": "mechanical",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2022-12-30/pdf/2022-28316.pdf"
+ },
+ {
+  "term": "Cost-of-living adjustment (COLA)",
+  "definition": "The yearly inflation adjustment to the US physical and download mechanical rate, linked to the urban consumer price index since Phonorecords IV.",
+  "section": "mechanical",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm"
+ },
+ {
+  "term": "Bundle",
+  "definition": "Under US mechanical rules, a subscription sold together with another product; it carries a lower mechanical rate than a standalone music service.",
+  "section": "streaming",
+  "source_url": "https://www.musicbusinessworldwide.com/spotify-wins-audiobook-bundling-lawsuit-as-court-dismisses-legal-action-brought-by-the-mlc"
+ },
+ {
+  "term": "Music Modernization Act (MMA)",
+  "definition": "2018 US law that created a blanket license for streaming mechanicals and the Mechanical Licensing Collective.",
+  "section": "mechanical",
+  "source_url": "https://www.themlc.com/historical-royalties"
+ },
+ {
+  "term": "The MLC (Mechanical Licensing Collective)",
+  "definition": "The US body that has collected and distributed streaming mechanicals since 2021; more than $4.2bn distributed by September 2026.",
+  "section": "mechanical",
+  "source_url": "https://www.musicbusinessworldwide.com/the-mlc-has-paid-out-more-than-4-2bn-to-songwriters-and-publishers-to-date-and-will-begin-market-share-distributions-of-unmatched-and-unclaimed-royalties-in-april-2027/"
+ },
+ {
+  "term": "Unmatched royalties (black box)",
+  "definition": "Royalties collected for songs whose owners cannot be identified. US services handed $424.4M of historical unmatched mechanicals to the MLC in 2021.",
+  "section": "mechanical",
+  "source_url": "https://www.themlc.com/historical-royalties"
+ },
+ {
+  "term": "Market share distribution",
+  "definition": "Paying long-unmatched royalties to known owners in proportion to usage. The MLC's first is scheduled for April 2027.",
+  "section": "mechanical",
+  "source_url": "https://www.musicbusinessworldwide.com/the-mlc-has-paid-out-more-than-4-2bn-to-songwriters-and-publishers-to-date-and-will-begin-market-share-distributions-of-unmatched-and-unclaimed-royalties-in-april-2027/"
+ },
+ {
+  "term": "Match rate",
+  "definition": "The share of royalties tied to an identified owner; above 92% at the MLC as of 2026.",
+  "section": "mechanical",
+  "source_url": "https://www.musicbusinessworldwide.com/the-mlc-has-paid-out-more-than-4-2bn-to-songwriters-and-publishers-to-date-and-will-begin-market-share-distributions-of-unmatched-and-unclaimed-royalties-in-april-2027/"
+ },
+ {
+  "term": "Artist-centric model",
+  "definition": "Deezer and Universal's 2023 payout model that boosts professional artists and tracks fans seek out, and demonetizes non-artist noise.",
+  "section": "streaming",
+  "source_url": "https://variety.com/2023/music/news/universal-music-deezer-launch-artist-centric-streaming-payment-model-1235714873"
+ },
+ {
+  "term": "Functional noise",
+  "definition": "White noise, rain and similar tracks; since April 2024 Spotify requires them to run at least two minutes to earn royalties.",
+  "section": "streaming",
+  "source_url": "https://artists.spotify.com/en/blog/modernizing-our-royalty-system"
+ },
+ {
+  "term": "Artificial streaming",
+  "definition": "Fake plays generated by bots or schemes. Spotify charges labels and distributors per track when it detects flagrant cases.",
+  "section": "streaming",
+  "source_url": "https://artists.spotify.com/en/blog/modernizing-our-royalty-system"
+ },
+ {
+  "term": "Equitable remuneration",
+  "definition": "A right for performers to a share of income; the UK DCMS Committee recommended a 50-50 label-performer version for streams in 2021, as with broadcast.",
+  "section": "streaming",
+  "source_url": "https://www.musicweek.com/news/read/streaming-needs-a-complete-reset-dcms-committee-report-calls-for-government-to-fix-music-industry/083703"
+ },
+ {
+  "term": "Content ID",
+  "definition": "YouTube's system that matches uploads to rights holders' reference files so they can monetize, block or track them.",
+  "section": "streaming",
+  "source_url": "https://www.digitalmusicnews.com/2025/05/23/youtube-content-id-payouts/"
+ }
+]

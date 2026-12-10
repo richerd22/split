@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How much does Spotify pay per stream?",
+  "a": "There is no fixed per-stream rate. Spotify pays rights holders a share of its revenue - about two-thirds of music revenue by its own account, more than $11bn for 2025 - and what one play is worth varies with country, subscription type and total plays.",
+  "section": "streaming"
+ },
+ {
+  "q": "What is the mechanical royalty rate for 2026?",
+  "a": "The US statutory rate for physical copies and downloads is 13.1 cents per song, or 2.52 cents per minute for longer songs, as reported for 2026. It has risen each year with inflation since Phonorecords IV set 12 cents for 2023.",
+  "section": "mechanical"
+ },
+ {
+  "q": "Why was the mechanical royalty 2 cents for 69 years?",
+  "a": "The US Copyright Act of 1909 fixed the rate at 2 cents per copy and nothing in the law adjusted it. It changed only when the 1976 Copyright Act took effect on January 1, 1978, raising it to 2.75 cents.",
+  "section": "mechanical"
+ },
+ {
+  "q": "What is the MLC?",
+  "a": "The Mechanical Licensing Collective, created by the 2018 Music Modernization Act, collects and pays US streaming mechanical royalties. It reported more than $4.2bn distributed from January 2021 to September 2026.",
+  "section": "mechanical"
+ },
+ {
+  "q": "What are black box royalties?",
+  "a": "Royalties collected for songs whose owners cannot be identified. US streaming services transferred $424.4M of historical unmatched mechanicals to the MLC in 2021, and the MLC plans its first market share distribution of unmatched money in April 2027.",
+  "section": "mechanical"
+ },
+ {
+  "q": "Do songs with under 1,000 streams make money on Spotify?",
+  "a": "Since April 1, 2024, a track needs at least 1,000 streams in the previous 12 months to earn recorded-music royalties on Spotify. Functional noise tracks must also be at least two minutes long to earn.",
+  "section": "streaming"
+ },
+ {
+  "q": "What does Spotify's audiobook bundle mean for songwriters?",
+  "a": "In March 2024 Spotify reclassified Premium as a bundle, which carries a lower US mechanical rate. The MLC sued; a federal judge in New York dismissed the original claims with prejudice on January 29, 2025, then let the MLC file an amended complaint over how Spotify calculated bundle royalties. That case continues.",
+  "section": "streaming"
+ },
+ {
+  "q": "What is Deezer's artist-centric model?",
+  "a": "A payout model announced by Deezer and Universal in September 2023 that gives a double boost to artists with at least 1,000 monthly streams from 500 unique listeners, boosts tracks fans seek out and demonetizes non-artist noise.",
+  "section": "streaming"
+ }
+]

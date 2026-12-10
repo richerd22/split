@@ -1,0 +1,47 @@
+# The Split: how a song gets paid - royalties, PROs, mechanicals, streaming payouts, sync, catalog sales and the famous cases
+
+> An independent, cited field guide to how a song gets paid: the two copyrights, performance and mechanical royalties, streaming payouts, record and publishing deals, sync, catalog sales and the court cases.
+
+Independent cited field guide, 15,372 words, 116 sources, updated December 2026. Independent. Not affiliated with any label, publisher, society, platform or artist. General information, not legal, tax or financial advice.
+
+## Sections
+- [The two copyrights in every song](https://split.cold.fyi/basics/): A recorded song is two pieces of property. The **musical work** is the composition and lyrics, usually written by songwriters; the **sound recording** is the fixed recording, made by performers, producers and engineers. They are owned and licensed separately and paid through different collectors, and in the US they don't even carry the same rights: the song is paid every time it is performed in public, the recording only when the performance is a digital transmission.
+- [Performance royalties and the societies](https://split.cold.fyi/performance/): Every time a song is played in public - on radio, on TV, in a club, a shop or a stadium - its writers and publishers are owed a performance royalty, collected by a society that licenses thousands of users at once and pays its members. The US has four such societies, two of them under antitrust consent decrees since 1941. Abroad the job falls to national societies such as PRS, GEMA and Sacem, and CISAC's 228 member societies collected €14.06bn for music creators in 2025.
+- [Neighboring rights and the radio exemption](https://split.cold.fyi/neighboring/): The recording has performance rights of its own, usually called **neighboring rights**, and they pay the label and the performers rather than the songwriter. In the US they apply only to digital transmissions, which SoundExchange collects and splits 50% to the rights owner, 45% to featured artists and 5% to session players and singers. AM/FM radio in the US pays performers and labels nothing, an exemption the American Music Fairness Act would end; the bill has not passed.
+- [Mechanical royalties: from piano rolls to the MLC](https://split.cold.fyi/mechanical/): A mechanical royalty is what a songwriter and publisher earn when their song is reproduced - pressed onto a record, sold as a download or streamed on demand. In the US the rate is set by law: Congress fixed it at 2 cents a copy in 1909, where it stayed for 69 years, and today three judges reset it in five-year cases called Phonorecords. Since 2021 a single collective, the MLC, has collected the streaming share, and the first general payout of the money it can't match to an owner is scheduled for April 2027.
+- [What a stream is worth](https://split.cold.fyi/streaming/): There is no per-stream rate; services pay rights holders a share of their revenue, and any per-stream figure is somebody dividing their own statement. Spotify says it paid out more than $11 billion for 2025, about two-thirds of its music revenue, and the UK competition regulator found recordings took 53% of UK streaming revenue in 2021, songs 15% and services 32%. Since late 2023 the rules for who gets paid have shifted, through Deezer's artist-centric model and Spotify's 1,000-stream threshold and audiobook bundle, and what reaches an artist after all that depends on their own deal.
+- [Record deals and publishing deals](https://split.cold.fyi/deals/): A record deal pays the artist a percentage of what the recordings earn, and the label first earns back the advance and the recording costs out of the artist's share. On a conventional deal, the figures reported to the UK Parliament and in the trade run from about 15% to 25%; profit-share deals split closer to 50/50. Publishing deals cover the song rather than the recording, and come in three common shapes that differ in how much of the copyright the writer gives up. Every split is negotiated, and the paperwork between co-writers matters as much as the contract with the company.
+- [Sync: songs in films, shows, ads and games](https://split.cold.fyi/sync/): A sync is the use of music alongside moving pictures, and it needs permission twice: once from whoever owns the song and once from whoever owns the recording. Music supervisors pick the music and clear it, and they favor tracks whose rights are clean and whose splits are settled. Trailers and commercials tend to pay the most, though the fees themselves are rarely published. Every so often a sync does more than pay a fee: in 2022 a scene in Stranger Things sent a 37-year-old Kate Bush single to No. 1 in the UK.
+- [The catalog boom](https://split.cold.fyi/catalogs/): Since 2020 some of the biggest names in music have sold their songs, their recordings or both, often for nine- or ten-figure sums that the buyers never confirm. Bob Dylan sold his songwriting to Universal, Bruce Springsteen sold his recordings and his songs to Sony, and Sony went on to buy into Queen, Pink Floyd and Michael Jackson. Hipgnosis, the fund that turned old songs into a stock-market pitch, was taken private by Blackstone in 2024, renamed, and sold on to Sony in 2026. And Taylor Swift, whose early masters changed hands twice without her, bought them back in 2025.
+- [The court file: famous royalty and credit fights](https://split.cold.fyi/cases/): Most royalty fights end in a quiet change to a credit line, but the ones that reach a courtroom set the rules everyone else writes under. A birthday song turned out to have no valid copyright claim behind decades of fees, a Beatle was found to have copied without meaning to, and two Ninth Circuit cases a few years apart ended in opposite verdicts over how close is too close.
+- [AI, fake streams and the next fight](https://split.cold.fyi/ai/): Most streaming money is split from a shared pool by share of plays, which makes fake plays and cheap filler a fight over everyone's slice. In 2024 US prosecutors charged a musician with running AI-made songs through bot accounts for more than $10 million in royalties; he pleaded guilty in 2026. Reporting in December 2024 described Spotify filling mood playlists with music from a small set of suppliers. In late 2025 the record majors began settling their lawsuits against the AI song generators Udio and Suno and turning them into licensing deals.
+
+## Tools and data
+- Music royalty collecting societies around the world: https://split.cold.fyi/societies/ (data https://split.cold.fyi/societies.json)
+- Royalty rates and payouts by year: the numbers behind a song: https://split.cold.fyi/rates/ (data https://split.cold.fyi/rates.json)
+- Music catalog sales and rights deals: who bought what and for how much: https://split.cold.fyi/sales/ (data https://split.cold.fyi/sales.json)
+- Famous music copyright and royalty disputes and how they ended: https://split.cold.fyi/disputes/ (data https://split.cold.fyi/disputes.json)
+- https://split.cold.fyi/sections.json, https://split.cold.fyi/sources.json, https://split.cold.fyi/timeline.json
+- Everything on one page: https://split.cold.fyi/all/
+
+## Sister guides
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Musical work",
+  "definition": "The song itself: the composition and any lyrics, usually created by a songwriter or composer. Also called the composition or the publishing.",
+  "section": "basics",
+  "source_url": "https://copyright.gov/engage/musicians/"
+ },
+ {
+  "term": "Sound recording",
+  "definition": "A fixed recording of sounds, made by the performer, producer or others. Also called the master. It is a separate copyright from the song it records.",
+  "section": "basics",
+  "source_url": "https://copyright.gov/engage/musicians/"
+ },
+ {
+  "term": "Public performance right",
+  "definition": "The right to perform a work in public. In the US a song has the full right, while a sound recording has it only for digital audio transmissions.",
+  "section": "basics",
+  "source_url": "https://copyright.gov/engage/musicians/"
+ },
+ {
+  "term": "Performing rights organization (PRO)",
+  "definition": "A body that licenses public performance of its members' songs and pays the writers and publishers. In the US: ASCAP, BMI, SESAC and GMR.",
+  "section": "performance",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html"
+ },
+ {
+  "term": "Collecting society",
+  "definition": "The general term outside the US for a collective rights body, such as PRS for Music, GEMA, Sacem or JASRAC. CISAC counts 228 member societies in 111 countries and territories.",
+  "section": "performance",
+  "source_url": "https://www.musicweek.com/publishing/read/cisac-music-collections-up-12-in-2025-to-eur14-billion/095400"
+ },
+ {
+  "term": "Consent decree",
+  "definition": "A court-supervised antitrust settlement. ASCAP and BMI have operated under DOJ consent decrees since 1941.",
+  "section": "performance",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html"
+ },
+ {
+  "term": "Rate court",
+  "definition": "The federal court for the Southern District of New York, which sets an ASCAP or BMI fee when the society and a user cannot agree.",
+  "section": "performance",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html"
+ },
+ {
+  "term": "Blanket licence",
+  "definition": "One licence covering a whole repertoire. In the US, the Music Modernization Act created one for digital mechanicals from January 1, 2021.",
+  "section": "basics",
+  "source_url": "https://copyright.gov/engage/musicians/"
+ },
+ {
+  "term": "Fractional licensing",
+  "definition": "Each co-owner of a song licenses only their own share. Courts upheld it under the BMI decree in 2016 and 2017.",
+  "section": "performance",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html"
+ },
+ {
+  "term": "Full-work licensing",
+  "definition": "A licence that covers every song in a society's catalog in full, so a user faces no infringement claim from a co-owner. DOJ read the consent decrees this way in 2016; the courts rejected that reading.",
+  "section": "performance",
+  "source_url": "https://www.justice.gov/opa/pr/justice-department-completes-review-ascap-and-bmi-consent-decrees-proposing-no-modifications"
+ },
+ {
+  "term": "RMLC",
+  "definition": "The Radio Music License Committee, which negotiates performance licences on behalf of US commercial radio.",
+  "section": "performance",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html"
+ },
+ {
+  "term": "Neighboring rights",
+  "definition": "Rights in recordings and performances, paid to performers and the owners of the master, as collected by PPL in the UK.",
+  "section": "neighboring",
+  "source_url": "https://www.ppluk.com/about-us/news/ppl-delivers-4-75-year-on-year-growth-with-annual-revenue-of-315-3-million-driven-by-a-strong-international-performance/"
+ },
+ {
+  "term": "Digital performance royalty",
+  "definition": "The US statutory royalty paid by satellite radio, webcasters and similar digital services, collected by SoundExchange and split 50% to the master owner, 45% to featured artists and 5% to non-featured artists.",
+  "section": "neighboring",
+  "source_url": "https://www.soundexchange.com/digital-performance-royalties/"
+ },
+ {
+  "term": "Sections 112 and 114",
+  "definition": "The US statutory licences for ephemeral copies and digital performance of sound recordings, administered by SoundExchange.",
+  "section": "neighboring",
+  "source_url": "https://www.soundexchange.com/wp-content/uploads/2026/03/2025-SoundExchange-Fiscal-Report-Unaudited-Final.pdf"
+ },
+ {
+  "term": "Non-featured artist",
+  "definition": "A session musician or backing vocalist. Under 17 U.S.C. section 114(g)(2), 2.5% of SoundExchange royalties goes to each group.",
+  "section": "neighboring",
+  "source_url": "https://www.soundexchange.com/wp-content/uploads/2026/03/2025-SoundExchange-Fiscal-Report-Unaudited-Final.pdf"
+ },
+ {
+  "term": "Terrestrial radio exemption",
+  "definition": "US AM/FM stations pay for songs through the PROs but pay performers and labels nothing for the recording.",
+  "section": "neighboring",
+  "source_url": "https://www.grammy.com/advocacy/issues-policy/american-music-fairness-act/"
+ },
+ {
+  "term": "American Music Fairness Act (AMFA)",
+  "definition": "A US bill, reintroduced in January 2025 as S.326 and H.R.861, that would create an AM/FM performance right for sound recordings.",
+  "section": "neighboring",
+  "source_url": "https://copyrightalliance.org/?p=16736"
+ },
+ {
+  "term": "Writer's share and publisher's share",
+  "definition": "The two halves of a performance royalty. BMI counts each royalty as 200%: 100% for writers and 100% for publishers, with writers receiving the full 200% when no publisher holds the rights.",
+  "section": "performance",
+  "source_url": "https://www.bmi.com/creators/royalty/general_information"
+ },
+ {
+  "term": "Cue sheet",
+  "definition": "A log of all the music used in a film or TV production, prepared by the production company, which PROs use to track and pay for that music.",
+  "section": "performance",
+  "source_url": "https://www.bmi.com/creators/detail/what_is_a_cue_sheet"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Is \"Happy Birthday\" still copyrighted?",
+  "a": "In 2015 a US federal judge ruled Warner/Chappell's copyright claim invalid, because the 1935 registration covered only a piano arrangement. Warner/Chappell settled the class action for a reported $14 million in 2016, and the song was expected to enter the public domain once the ruling became final.",
+  "section": "cases"
+ },
+ {
+  "q": "Who gets the royalties from \"Bitter Sweet Symphony\"?",
+  "a": "A 1997 settlement gave ABKCO 100% of the publishing. In 2019 Jagger and Richards gave up their writing credits and passed their future songwriter royalties to Richard Ashcroft; ABKCO remains the publisher.",
+  "section": "cases"
+ },
+ {
+  "q": "Why did \"Blurred Lines\" lose but \"Stairway to Heaven\" win?",
+  "a": "Both went to juries: one found for the Gaye family, the other for Led Zeppelin, and the Ninth Circuit affirmed both verdicts. In the 2020 Stairway decision the court held that the deposit copy defined the copyright and rejected the inverse ratio rule.",
+  "section": "cases"
+ },
+ {
+  "q": "Did Ed Sheeran copy \"Let's Get It On\"?",
+  "a": "No, according to a Manhattan jury on May 4, 2023. The plaintiffs were the heirs of co-writer Ed Townsend, not the Gaye family.",
+  "section": "cases"
+ },
+ {
+  "q": "Why is Tom Petty credited on \"Stay With Me\"?",
+  "a": "Petty and Jeff Lynne were added as co-writers in 2015 after Petty's team noticed similarities to \"I Won't Back Down.\" Billboard described an amicable agreement with no lawsuit.",
+  "section": "cases"
+ },
+ {
+  "q": "What are Spotify's ghost artists?",
+  "a": "Liz Pelly's Harper's report, as summarized by The FADER, described a Spotify program called Perfect Fit Content that places music from partner suppliers under mostly empty artist profiles on mood playlists. About 20 songwriters are reportedly behind more than 500 such artists.",
+  "section": "ai"
+ },
+ {
+  "q": "Is it illegal to stream AI songs with bots for royalties?",
+  "a": "In 2024 US prosecutors charged Michael Smith with wire fraud and money laundering conspiracy, alleging he used AI-made songs and bot accounts to collect more than $10 million in royalties. In March 2026 he pleaded guilty to one count of conspiracy to commit wire fraud, and in October 2026 he was sentenced to 18 months in prison.",
+  "section": "ai"
+ },
+ {
+  "q": "Did Suno and Udio settle with the record labels?",
+  "a": "UMG and Warner settled with Udio, and Warner settled with Suno, in October and November 2025, each with licensing deals for platforms due in 2026. UMG and Sony's suit against Suno was still pending in November 2026, and Sony was still pursuing its case against Udio in July 2026.",
+  "section": "ai"
+ }
+]

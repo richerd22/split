@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Happy Birthday to You",
+  "year": "2016",
+  "parties": "Class led by filmmaker Jennifer Nelson v. Warner/Chappell",
+  "about": "Whether Warner/Chappell held a valid copyright in the song",
+  "outcome": "2015 ruling that the copyright claim was invalid; settled for a reported $14 million in 2016",
+  "source_url": "https://www.rollingstone.com/music/music-news/warner-music-settles-happy-birthday-lawsuit-for-14-million-182584/"
+ },
+ {
+  "name": "My Sweet Lord",
+  "year": "1976",
+  "parties": "Bright Tunes Music Corp. v. Harrisongs Music",
+  "about": "Whether \"My Sweet Lord\" infringed \"He's So Fine\"",
+  "outcome": "S.D.N.Y. held the song infringed, though \"subconsciously accomplished\"",
+  "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp/420/177/1738901/"
+ },
+ {
+  "name": "Bitter Sweet Symphony",
+  "year": "2019",
+  "parties": "ABKCO (Allen Klein's company); The Verve's Richard Ashcroft; Jagger and Richards",
+  "about": "Uncleared composition in a four-second sample of \"The Last Time\"",
+  "outcome": "1997 settlement gave ABKCO 100% of the publishing; in 2019 Jagger and Richards ceded credits and future songwriter royalties to Ashcroft",
+  "source_url": "https://www.billboard.com/articles/business/8517222/bitter-sweet-symphony-saga-richard-ashcroft-lost-won-songwriting-rights"
+ },
+ {
+  "name": "Blurred Lines",
+  "year": "2018",
+  "parties": "Williams v. Gaye",
+  "about": "Whether \"Blurred Lines\" copied \"Got to Give It Up\"",
+  "outcome": "Ninth Circuit upheld the jury verdict, $5.3 million award and 50% running royalty for the Gaye family",
+  "source_url": "https://www.cbsnews.com/texas/news/marvin-gaye-robin-thicke-blurred-lines"
+ },
+ {
+  "name": "Stairway to Heaven",
+  "year": "2020",
+  "parties": "Skidmore (Randy Wolfe estate) v. Led Zeppelin",
+  "about": "Whether \"Stairway to Heaven\" copied Spirit's \"Taurus\"",
+  "outcome": "En banc Ninth Circuit affirmed judgment for Led Zeppelin; Supreme Court declined review in October 2020",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/16-56057/16-56057-2020-03-09.html"
+ },
+ {
+  "name": "Thinking Out Loud",
+  "year": "2023",
+  "parties": "Heirs of Ed Townsend v. Ed Sheeran",
+  "about": "Whether \"Thinking Out Loud\" copied \"Let's Get It On\"",
+  "outcome": "Jury found Sheeran not liable",
+  "source_url": "https://abc7ny.com/post/ed-sheeran-trial-copyright-marvin-gaye/13212165/"
+ },
+ {
+  "name": "Photograph",
+  "year": "2017",
+  "parties": "Ed Sheeran (suit over \"Photograph\")",
+  "about": "Copyright claim over \"Photograph\"",
+  "outcome": "Settled for $20 million (reported)",
+  "source_url": "https://www.rollingstone.com/music/music-news/ed-sheeran-not-liable-thinking-out-loud-trial-1234724464/"
+ },
+ {
+  "name": "Stay With Me",
+  "year": "2015",
+  "parties": "Sam Smith; Tom Petty and Jeff Lynne",
+  "about": "Similarity to \"I Won't Back Down\"",
+  "outcome": "Petty and Lynne added as co-writers in what Smith's representative called an \"immediate and amicable agreement\"",
+  "source_url": "https://www.billboard.com/articles/business/6450921/sam-smith-tom-petty-stay-with-me"
+ },
+ {
+  "name": "Uptown Funk",
+  "year": "2015",
+  "parties": "RCA; writers of the Gap Band's \"Oops Up Side Your Head\"",
+  "about": "Claim filed through YouTube's content system",
+  "outcome": "Five writers added to the six existing credits; no percentages reported",
+  "source_url": "https://time.com/3844317/uptown-funk-gap-band-song-credit"
+ },
+ {
+  "name": "Good 4 U",
+  "year": "2021",
+  "parties": "Olivia Rodrigo; Hayley Williams and Josh Farro",
+  "about": "Interpolation of \"Misery Business\"",
+  "outcome": "Williams and Farro added as co-writers; no percentages reported",
+  "source_url": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-good-4-u-paramore-hayley-williams-writing-credit-1216729/"
+ },
+ {
+  "name": "Spinal Tap soundtrack",
+  "year": "2019",
+  "parties": "Spinal Tap creators v. Universal Music Group",
+  "about": "Soundtrack rights and income",
+  "outcome": "Settled; rights to go to the creators \"eventually\"",
+  "source_url": "https://www.rollingstone.com/music/music-news/spinal-tap-creators-universal-music-group-soundtrack-lawsuit-settle-908359/"
+ },
+ {
+  "name": "Spinal Tap profits",
+  "year": "2020",
+  "parties": "Spinal Tap creators v. Vivendi/StudioCanal",
+  "about": "Profit accounting; by Vivendi's figures cited in the suit, $81 merchandising and $98 soundtrack income",
+  "outcome": "Settlement reported in court records; terms not disclosed",
+  "source_url": "https://www.cbsnews.com/losangeles/news/spinal-tap-lawsuit-profits-harry-shearer-rob-reiner-christopher-guest-michael-mckean"
+ },
+ {
+  "name": "US v. Michael Smith",
+  "year": "2026",
+  "parties": "United States v. Michael Smith (SDNY)",
+  "about": "Alleged bot streaming of AI-generated songs for royalties",
+  "outcome": "Indicted Sept 2024; pleaded guilty March 19, 2026 to one count of conspiracy to commit wire fraud; sentenced Oct 6, 2026 to 18 months in prison, forfeiture $8,091,843.64",
+  "source_url": "https://www.musicbusinessworldwide.com/man-behind-8m-ai-song-and-bot-streaming-fraud-is-sentenced-to-18-months-in-prison/"
+ },
+ {
+  "name": "UMG v. Udio",
+  "year": "2025",
+  "parties": "Universal Music Group and Udio",
+  "about": "Copyright suit over the AI music platform",
+  "outcome": "Settled with licensing deals; amount undisclosed",
+  "source_url": "https://www.musicbusinessworldwide.com/universal-music-settles-udio-lawsuit-strikes-deal-for-licensed-ai-music-platform"
+ },
+ {
+  "name": "WMG v. Udio",
+  "year": "2025",
+  "parties": "Warner Music Group and Udio",
+  "about": "Copyright suit over the AI music platform",
+  "outcome": "Settled with a licensing deal for a 2026 platform",
+  "source_url": "https://www.musicbusinessworldwide.com/warner-music-settles-udio-lawsuit-strikes-licensing-deal-with-ai-platform"
+ },
+ {
+  "name": "WMG v. Suno",
+  "year": "2025",
+  "parties": "Warner Music Group and Suno",
+  "about": "Copyright suit over the AI music platform",
+  "outcome": "Settled; licensed models in 2026; Suno acquired Songkick",
+  "source_url": "https://www.musicbusinessworldwide.com/warner-music-group-settles-with-suno-strikes-first-of-its-kind-deal-with-ai-song-generator/"
+ },
+ {
+  "name": "KLAY licenses",
+  "year": "2025",
+  "parties": "UMG, Sony Music and Warner Music Group (and publishing arms) and KLAY Vision",
+  "about": "Licensing for an AI music platform",
+  "outcome": "Separate licensing deals announced Nov 20, 2025; financial terms not disclosed",
+  "source_url": "https://www.musicbusinessworldwide.com/umg-sony-and-warner-strike-licensing-deals-with-new-ai-music-platform-klay"
+ },
+ {
+  "name": "UMG and Sony v. Suno",
+  "year": "2026",
+  "parties": "Universal Music Group and Sony Music v. Suno (D. Mass.)",
+  "about": "Copyright suit over training the AI platform on recordings",
+  "outcome": "Pending as of November 2026; second suit filed Sept 18, 2026",
+  "source_url": "https://musicbusinessworldwide.com/umg-sony-and-distrokid-tell-court-they-are-working-on-a-resolution-in-dispute-over-ai-music-data-for-suno-case/"
+ },
+ {
+  "name": "Sony v. Udio",
+  "year": "2026",
+  "parties": "Sony Music v. Udio (S.D.N.Y.)",
+  "about": "Copyright suit over the AI music platform",
+  "outcome": "Continuing in July 2026, when the judge denied adding 30,442 recordings",
+  "source_url": "https://www.musicbusinessworldwide.com/after-a-judge-denied-sonys-move-to-expand-its-udio-case-suno-asks-court-to-reject-umg-and-sonys-bid-to-add-61k-recordings/"
+ }
+]

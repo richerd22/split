@@ -1,0 +1,93 @@
+[
+ {
+  "date": "1908-02-24",
+  "label": "White-Smith v. Apollo",
+  "detail": "The US Supreme Court rules that perforated piano rolls are not copies of musical works.",
+  "source_url": "https://copyright.gov/timeline/timeline_1900-1950.html",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1909-03-04",
+  "label": "First compulsory mechanical license",
+  "detail": "The US Copyright Act of 1909 creates the mechanical right and a compulsory license at 2 cents a copy.",
+  "source_url": "https://copyright.gov/timeline/timeline_1900-1950.html",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1978-01-01",
+  "label": "2 cents ends after 69 years",
+  "detail": "The 1976 Copyright Act takes effect, raising the US mechanical rate to 2.75 cents or 0.5 cent per minute.",
+  "source_url": "https://www.Copyright.Gov/licensing/m200a.pdf",
+  "era": "1946-1999"
+ },
+ {
+  "date": "2021-02-15",
+  "label": "Black box handover deadline",
+  "detail": "US streaming services must transfer historical unmatched mechanicals to the MLC; 21 services hand over $424.4M.",
+  "source_url": "https://www.themlc.com/historical-royalties",
+  "era": "2000-now"
+ },
+ {
+  "date": "2021-07-15",
+  "label": "UK MPs call for a streaming reset",
+  "detail": "The Commons DCMS Committee says streaming needs a complete reset and recommends equitable remuneration.",
+  "source_url": "https://www.musicweek.com/news/read/streaming-needs-a-complete-reset-dcms-committee-report-calls-for-government-to-fix-music-industry/083703",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-11-29",
+  "label": "CMA final report",
+  "detail": "The UK regulator finds no evidence of substantial and sustained excess profits by the majors and opens no market investigation.",
+  "source_url": "https://www.gov.uk/government/publications/music-and-streaming-market-study-final-report/executive-summary",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-12-16",
+  "label": "Phonorecords IV rate published",
+  "detail": "US physical and download mechanical set at 12 cents for 2023, then adjusted yearly for inflation.",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2022-12-16/html/2022-27237.htm",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-09",
+  "label": "Deezer and UMG artist-centric model",
+  "detail": "Announced to launch in France in late 2023.",
+  "source_url": "https://variety.com/2023/music/news/universal-music-deezer-launch-artist-centric-streaming-payment-model-1235714873",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-01-31",
+  "label": "UMG-TikTok license expires",
+  "detail": "UMG music leaves TikTok in February; a new deal in May 2024 brings it back.",
+  "source_url": "https://www.musicbusinessworldwide.com/universal-to-stop-licensing-its-music-to-tiktok-tomorrow/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-04-01",
+  "label": "Spotify's 1,000-stream threshold goes live",
+  "detail": "Tracks need 1,000 streams in 12 months to earn recorded-music royalties.",
+  "source_url": "https://artists.spotify.com/en/blog/modernizing-our-royalty-system",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-01-29",
+  "label": "MLC v. Spotify dismissed",
+  "detail": "SDNY finds Spotify Premium properly categorized as a bundle and dismisses the MLC's case with prejudice.",
+  "source_url": "https://www.musicbusinessworldwide.com/spotify-wins-audiobook-bundling-lawsuit-as-court-dismisses-legal-action-brought-by-the-mlc",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-09-01",
+  "label": "MLC v. Spotify: no immediate appeal",
+  "detail": "Judge Torres denies the MLC's request to appeal the 2025 bundle ruling mid-case and strikes Spotify's unclean hands defense; the amended case continues.",
+  "source_url": "https://www.hypebot.com/spotify-and-the-mlc-both-score-wins-in-latest-royalty-ruling/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2027-04",
+  "label": "First MLC market share distribution",
+  "detail": "Scheduled payout of unmatched royalties, starting with January 2021 usage.",
+  "source_url": "https://www.musicbusinessworldwide.com/the-mlc-has-paid-out-more-than-4-2bn-to-songwriters-and-publishers-to-date-and-will-begin-market-share-distributions-of-unmatched-and-unclaimed-royalties-in-april-2027/",
+  "era": "2000-now"
+ }
+]

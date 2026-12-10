@@ -1,0 +1,100 @@
+[
+ {
+  "date": "1851-01-31",
+  "label": "Sacem recognized in Paris",
+  "detail": "A Paris notary recognizes the society of authors, composers and music publishers as SACEM.",
+  "source_url": "https://sacem.lu/en/sacem-luxembourg/our-mission/historical-background",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1914-02-13",
+  "label": "ASCAP founded",
+  "detail": "Victor Herbert gathers founders including John Philip Sousa and Irving Berlin. ASCAP collects alone until 1940.",
+  "source_url": "https://www.npr.org/2014/02/13/275920416/collecting-money-for-songwriters-a-100-year-tug-of-war",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1930",
+  "label": "SESAC founded",
+  "detail": "The second-oldest US performing rights organization, later for-profit and invitation-only.",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1939",
+  "label": "BMI founded by broadcasters",
+  "detail": "Radio industry leaders found BMI at the National Association of Broadcasters convention in Chicago as a competitor to ASCAP.",
+  "source_url": "https://www.bmi.com/about/history",
+  "era": "1800-1945"
+ },
+ {
+  "date": "1941",
+  "label": "ASCAP and BMI consent decrees",
+  "detail": "Both societies begin operating under Justice Department antitrust consent decrees, with a federal rate court to settle fees.",
+  "source_url": "https://www.everycrsreport.com/files/2020-03-17_IF11463_b58be0f83fec2113008eaae60a5f9caa0862ee01.html",
+  "era": "1800-1945"
+ },
+ {
+  "date": "2003-09-22",
+  "label": "SoundExchange incorporated",
+  "detail": "It becomes the sole collector designated by the Copyright Royalty Board for US digital performance royalties.",
+  "source_url": "https://www.soundexchange.com/wp-content/uploads/2026/03/2025-SoundExchange-Fiscal-Report-Unaudited-Final.pdf",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016-08-04",
+  "label": "DOJ leaves the decrees unchanged",
+  "detail": "A review opened in 2014 ends with no modifications; the courts later reject DOJ's full-work licensing reading.",
+  "source_url": "https://www.justice.gov/opa/pr/justice-department-completes-review-ascap-and-bmi-consent-decrees-proposing-no-modifications",
+  "era": "2000-now"
+ },
+ {
+  "date": "2021-01-01",
+  "label": "US blanket licence for digital mechanicals",
+  "detail": "Under the Music Modernization Act, digital services pay mechanicals under one blanket licence administered by The MLC.",
+  "source_url": "https://copyright.gov/engage/musicians/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-02",
+  "label": "RMLC and GMR settle",
+  "detail": "US commercial radio's licensing committee and Global Music Rights announce a final settlement; most stations take long-term GMR licences from April 1, 2022.",
+  "source_url": "https://www.musicbusinessworldwide.com/irving-azoffs-global-music-rights-and-commercial-radio-body-reach-final-settlement-agreement123/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2022-12",
+  "label": "AMFA clears House Judiciary",
+  "detail": "The committee advances the American Music Fairness Act by voice vote; ranking member Jim Jordan says it is not likely to pass that Congress.",
+  "source_url": "https://rbr.com/?p=270923",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024",
+  "label": "New Mountain Capital buys BMI",
+  "detail": "The sale sets aside $100m of proceeds for affiliates, two years after BMI moved to for-profit operation.",
+  "source_url": "https://www.bmi.com/about/history",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-12-09",
+  "label": "Senate hearing on radio royalties",
+  "detail": "The Senate Judiciary IP Subcommittee holds a hearing on AMFA, with testimony from Gene Simmons.",
+  "source_url": "https://copyrightalliance.org/?p=16736",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-03-18",
+  "label": "SoundExchange passes $13bn",
+  "detail": "Cumulative distributions to artists and rights owners since 2003 top $13bn.",
+  "source_url": "https://www.soundexchange.com/news/soundexchange-tops-13b-distribution-milestone/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-11-04",
+  "label": "CISAC: €14.06bn for 2025",
+  "detail": "Global music collections rise 11.9%, with The MLC counted for the first time.",
+  "source_url": "https://musicbusinessworldwide.com/5-things-to-know-about-cisacs-global-report-as-songwriter-royalty-collections-hit-record-15-9b-in-2025-with-900m-from-the-mlc-and-ai-in-focus",
+  "era": "2000-now"
+ }
+]

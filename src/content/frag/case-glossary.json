@@ -1,0 +1,86 @@
+[
+ {
+  "term": "Subconscious copying",
+  "definition": "Infringement without intent. A US federal court found it against George Harrison's \"My Sweet Lord\" in 1976.",
+  "section": "cases",
+  "source_url": "https://law.justia.com/cases/federal/district-courts/FSupp/420/177/1738901/"
+ },
+ {
+  "term": "Running royalty",
+  "definition": "An ongoing share of a song's future income awarded by a court, as affirmed for the Gaye family in Williams v. Gaye (2018).",
+  "section": "cases",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/15-56880/15-56880-2018-03-21.html"
+ },
+ {
+  "term": "Deposit copy",
+  "definition": "The copy of a work filed with the US Copyright Office. Under the 1909 Act it defined the scope of protection for an unpublished song.",
+  "section": "cases",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/16-56057/16-56057-2020-03-09.html"
+ },
+ {
+  "term": "1909 Copyright Act",
+  "definition": "The US copyright law that governs works from before 1978, applied in both the \"Blurred Lines\" and \"Stairway to Heaven\" appeals.",
+  "section": "cases",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/16-56057/16-56057-2020-03-09.html"
+ },
+ {
+  "term": "Inverse ratio rule",
+  "definition": "The old idea that strong proof of access lowers the bar for proving similarity. The Ninth Circuit rejected it in 2020, overruling its earlier cases.",
+  "section": "cases",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/16-56057/16-56057-2020-03-09.html"
+ },
+ {
+  "term": "En banc",
+  "definition": "A rehearing by a larger panel of an appeals court, as in the 2020 Ninth Circuit decision in Skidmore v. Led Zeppelin.",
+  "section": "cases",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/16-56057/16-56057-2020-03-09.html"
+ },
+ {
+  "term": "Public domain",
+  "definition": "The status of a work with no copyright owner, so no license fee is due. \"Happy Birthday\" was expected to enter it once the 2016 ruling became final.",
+  "section": "cases",
+  "source_url": "https://fortune.com/2016/06/27/happy-birthday-to-you/"
+ },
+ {
+  "term": "Class action",
+  "definition": "A lawsuit brought on behalf of a group, such as the payers of \"Happy Birthday\" license fees.",
+  "section": "cases",
+  "source_url": "https://www.rollingstone.com/music/music-news/warner-music-settles-happy-birthday-lawsuit-for-14-million-182584/"
+ },
+ {
+  "term": "Interpolation",
+  "definition": "Re-performing part of an existing song instead of sampling its recording; the basis for credits added to Olivia Rodrigo's \"Good 4 U\" in 2021.",
+  "section": "cases",
+  "source_url": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-good-4-u-paramore-hayley-williams-writing-credit-1216729/"
+ },
+ {
+  "term": "Sample clearance",
+  "definition": "Getting permission for both the master recording and the composition before using part of a recording; in \"Bitter Sweet Symphony\" only the master was cleared.",
+  "section": "cases",
+  "source_url": "https://www.billboard.com/articles/business/8517222/bitter-sweet-symphony-saga-richard-ashcroft-lost-won-songwriting-rights"
+ },
+ {
+  "term": "Perfect Fit Content (PFC)",
+  "definition": "Spotify's internal name, per Harper's reporting summarized by The FADER, for music from partner suppliers placed on mood playlists.",
+  "section": "ai",
+  "source_url": "https://www.thefader.com/2024/12/19/report-spotify-is-populating-its-playlists-with-ghost-artists"
+ },
+ {
+  "term": "Streaming fraud",
+  "definition": "Generating plays with bots or fake accounts to collect royalties; the subject of the 2024 US indictment of Michael Smith, who pleaded guilty in 2026.",
+  "section": "ai",
+  "source_url": "https://www.justice.gov/usao-sdny/pr/north-carolina-musician-charged-music-streaming-fraud-aided-artificial-intelligence"
+ },
+ {
+  "term": "Walled garden",
+  "definition": "A closed platform where AI-made songs can be played but not taken off it; how Udio's existing creations were held after its 2025 UMG settlement.",
+  "section": "ai",
+  "source_url": "https://www.musicbusinessworldwide.com/universal-music-settles-udio-lawsuit-strikes-deal-for-licensed-ai-music-platform"
+ },
+ {
+  "term": "Opt-in (AI)",
+  "definition": "An artist's choice whether an AI tool may use their name, image, likeness, voice or compositions, as in the 2025 Warner-Suno deal.",
+  "section": "ai",
+  "source_url": "https://www.musicbusinessworldwide.com/warner-music-group-settles-with-suno-strikes-first-of-its-kind-deal-with-ai-song-generator/"
+ }
+]
