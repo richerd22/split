@@ -1,0 +1,114 @@
+{
+ "name": "The Split",
+ "titles": {
+  "basics": "The two copyrights in every song, and who collects",
+  "deals": "Record deals and publishing deals explained: points, 360, splits",
+  "cases": "Famous song lawsuits: Bitter Sweet Symphony, Blurred Lines, more",
+  "catalogs": "Why artists sell their song catalogs, and for how much",
+  "ai": "AI music, fake streams and royalty fraud",
+  "sync": "Sync licensing: how songs get into films, ads and games",
+  "streaming": "How much a stream pays: Spotify, YouTube, TikTok"
+ },
+ "noticed": [
+  [
+   "A million streams and a sandwich",
+   "/streaming/#how-much-does-spotify-pay-per-stream"
+  ],
+  [
+   "The radio played it for free",
+   "/neighboring/#why-doesn-t-us-am-fm-radio-pay-artists"
+  ],
+  [
+   "Someone's singing Happy Birthday in a movie",
+   "/cases/#is-happy-birthday-still-copyrighted"
+  ],
+  [
+   "Bob Dylan sold everything",
+   "/catalogs/#how-much-did-bob-dylan-and-bruce-springsteen-sell-for"
+  ],
+  [
+   "She re-recorded the album",
+   "/catalogs/#does-taylor-swift-own-her-masters-now"
+  ],
+  [
+   "There are nine writers on this",
+   "/cases/#why-do-tom-petty-the-gap-band-and-paramore-have-credits-on-other-peopl"
+  ],
+  [
+   "The old song is number one again",
+   "/sync/#why-did-running-up-that-hill-go-to-no-1-in-2022"
+  ],
+  [
+   "The band doesn't exist",
+   "/ai/#was-the-velvet-sundown-an-ai-band"
+  ],
+  [
+   "Anyone can cover it?",
+   "/mechanical/#what-is-a-compulsory-license-and-why-does-anyone-get-to-cover-my-song"
+  ],
+  [
+   "We're signed and still broke",
+   "/deals/#what-does-recoup-mean-in-a-record-deal"
+  ],
+  [
+   "Who wrote which part?",
+   "/deals/#what-is-a-split-sheet-and-why-does-every-co-writer-need-one"
+  ],
+  [
+   "The check was 2 cents",
+   "/mechanical/#how-much-is-a-mechanical-royalty-worth-and-why-was-it-2-cents-for-69-y"
+  ]
+ ],
+ "headings": {
+  "basics": {
+   "how-big-is-each-side": "How big is publishing compared with recordings?",
+   "who-collects-for-each-copyright": "Who collects royalties for each copyright?"
+  },
+  "mechanical": {
+   "does-this-work-the-same-way-outside-the-us": "Do mechanical royalties work the same way outside the US?"
+  },
+  "streaming": {
+   "what-did-the-uk-investigations-find": "What did the UK investigations into streaming find?"
+  },
+  "performance": {
+   "who-collects-outside-the-us": "Who collects performance royalties outside the US?"
+  }
+ },
+ "also": {
+  "streaming": {
+   "how-much-does-spotify-pay-per-stream": "spotify pay rate million streams money"
+  }
+ },
+ "nextdoor": {
+  "deals": [
+   {
+    "at": "what-is-a-split-sheet-and-why-does-every-co-writer-need-one",
+    "name": "The Flip",
+    "url": "https://flip.cold.fyi/clearing/#how-much-does-it-cost-to-clear-a-sample",
+    "text": "How much does it cost to clear a sample?"
+   }
+  ],
+  "cases": [
+   {
+    "at": "is-happy-birthday-still-copyrighted",
+    "name": "The Truck",
+    "url": "https://truck.cold.fyi/songs/#do-ice-cream-trucks-have-to-pay-for-the-music",
+    "text": "Do ice cream trucks have to pay for the music?"
+   }
+  ],
+  "sync": [
+   {
+    "at": "how-much-does-a-song-get-paid-for-being-in-a-show-or-ad",
+    "name": "The Library",
+    "url": "https://library.cold.fyi/money/#how-much-does-production-music-cost-to-license-in-the-uk",
+    "text": "How much does production music cost to license in the UK?"
+   },
+   {
+    "at": "do-video-games-license-music-the-same-way",
+    "name": "The Radio Wheel",
+    "url": "https://radiowheel.cold.fyi/licensing/#how-does-music-licensing-for-a-video-game-work",
+    "text": "How does music licensing for a video game work?"
+   }
+  ]
+ }
+}
